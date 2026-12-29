@@ -1,2 +1,2 @@
-# Ola mundo
-Primeiro repositório versionado
+# Olá mundo
+Primeiro repositório versionado, utilizando VS CODE
